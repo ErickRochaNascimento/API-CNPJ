@@ -1,67 +1,72 @@
-# 🔍 Consulta de CNPJ — BrasilAPI
+# Consulta de CNPJ — BrasilAPI
 
-Um projeto simples e funcional desenvolvido em **HTML, CSS e JavaScript puro**, que permite consultar informações de empresas brasileiras a partir do **CNPJ**, utilizando a [BrasilAPI](https://brasilapi.com.br/).
+Aplicação web simples que consulta informações de empresas brasileiras a partir do CNPJ, utilizando a BrasilAPI.
 
-## 🚀 Demonstração
+> **Contexto:** Projeto pessoal
+> **Demo / site:** https://erickrochanascimento.github.io/API-CNPJ/
 
-O usuário insere um **CNPJ** no campo de busca e, ao clicar em **Consultar**, o sistema exibe dados como:
-- Nome Fantasia  
-- Razão Social  
-- Data de Abertura  
-- Situação Cadastral  
-- CNAE Principal  
-- Endereço completo  
-- Cidade e UF  
-- CEP  
-- Telefone e E-mail  
+## Sobre
 
-Tudo isso de forma rápida e estilizada, com uma interface moderna e responsiva.
+O usuário insere um CNPJ no campo de busca e, ao clicar em **Consultar**, o sistema exibe os dados da empresa de forma rápida e estilizada, com uma interface moderna e responsiva.
 
----
+## Funcionalidades
 
-## 🧩 Estrutura do Projeto
+- Consulta de empresa por CNPJ via BrasilAPI
+- Exibição de nome fantasia, razão social, data de abertura, situação cadastral e CNAE principal
+- Exibição de endereço completo, cidade e UF, CEP, telefone e e-mail
+- Mensagem de erro quando o CNPJ é inválido ou ocorre erro na requisição
+
+## Tecnologias
+
+- HTML5 — estrutura do site
+- CSS3 — design moderno e responsivo
+- JavaScript — consumo da API e manipulação do DOM
+- BrasilAPI — fonte de dados do CNPJ (https://brasilapi.com.br/)
+
+## Pré-requisitos
+
+Nenhum — basta abrir no navegador. É necessário acesso à internet para consultar a BrasilAPI.
+
+## Como visualizar
+
+```bash
+git clone https://github.com/ErickRochaNascimento/API-CNPJ.git
+```
+
+Depois, abra o arquivo `index.html` no navegador. A versão online está disponível em https://erickrochanascimento.github.io/API-CNPJ/
+
+## Estrutura
 
 ```
-📁 ConsultaCNPJ
-├── index.html     # Página principal com o campo de consulta
-├── style.css      # Estilos visuais da interface
-└── form.js        # Lógica de busca e exibição dos dados
+API-CNPJ/
+├── index.html  # página principal com o campo de consulta
+├── style.css   # estilos visuais da interface
+└── form.js     # lógica de busca e exibição dos dados
 ```
 
----
+## Como funciona
 
-## 🧠 Como Funciona
-
-1. O usuário digita o **CNPJ** no campo de texto.  
-2. A função `BuscarCNPJ()` (no arquivo `form.js`) é acionada ao clicar em **Consultar**.  
+1. O usuário digita o CNPJ no campo de texto.
+2. A função `BuscarCNPJ()` (no arquivo `form.js`) é acionada ao clicar em **Consultar**.
 3. O JavaScript:
    - Remove caracteres não numéricos do CNPJ.
-   - Faz uma requisição `fetch` para a **BrasilAPI**:  
+   - Faz uma requisição `fetch` para a BrasilAPI:
      ```
      https://brasilapi.com.br/api/cnpj/v1/{CNPJ}
      ```
    - Exibe as informações retornadas na tela.
 4. Caso o CNPJ seja inválido ou ocorra erro na requisição, uma mensagem de erro é exibida.
 
----
+## Exemplo de uso
 
-## 💻 Tecnologias Utilizadas
+**Entrada:**
 
-- **HTML5** — Estrutura do site  
-- **CSS3** — Design moderno e responsivo  
-- **JavaScript** — Consumo da API e manipulação do DOM  
-- **[BrasilAPI](https://brasilapi.com.br/)** — Fonte de dados do CNPJ  
-
----
-
-## 🧾 Exemplo de Uso
-
-**Entrada:**  
 ```
 CNPJ: 19131243000197
 ```
 
 **Saída esperada:**
+
 ```
 Nome Fantasia: EMPRESA X LTDA
 Razão Social: EMPRESA X COMÉRCIO DE ALIMENTOS LTDA
@@ -75,24 +80,12 @@ Telefone: (11) 1234-5678
 Email: contato@empresa.com.br
 ```
 
----
+## Licença
 
-## 🌐 Acesse o site online:
+Este projeto é de uso livre para fins de estudo e aprendizado. Os dados são públicos e provenientes da BrasilAPI (https://brasilapi.com.br/).
 
-O projeto está disponível publicamente através do GitHub Pages. Você pode testá-lo diretamente neste link:
-👉 https://erickrochanascimento.github.io/API-CNPJ/
+## Autor
 
----
-
-## 🪪 Licença
-
-Este projeto é de uso livre para fins de estudo e aprendizado.  
-Os dados são públicos e provenientes da [BrasilAPI](https://brasilapi.com.br/).
-
----
-
-## 🧑‍💻 Autor
-
-**Erick Rocha Nascimento**  
-🔗 [LinkedIn](https://www.linkedin.com/in/erickrochanascimento) | [GitHub](https://github.com/ErickRochaNascimento)
-
+**Erick Rocha Luciano Nascimento** — Análise e Desenvolvimento de Sistemas (IFBA)
+- GitHub: https://github.com/ErickRochaNascimento
+- LinkedIn: https://www.linkedin.com/in/erickrochanascimento
